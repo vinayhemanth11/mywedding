@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hemanth Vinay & Swetha Wedding</title>
+
+<style>
+
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background:#faf7f2;
+color:#333;
+scroll-behavior:smooth;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#000,#444);
+color:white;
+text-align:center;
+}
+
+header h1{
+font-size:48px;
+margin:10px;
+}
+
+header p{
+font-size:20px;
+}
+
+.hashtag{
+font-size:26px;
+color:#ffd700;
+margin-top:10px;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:white;
+padding:12px;
+text-align:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-weight:600;
+}
+
+section{
+padding:80px 20px;
+text-align:center;
+}
+
+.event{
+background:white;
+margin:25px auto;
+padding:25px;
+max-width:650px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.event h2{
+margin-top:0;
+}
+
+.mapbtn{
+display:inline-block;
+margin-top:12px;
+padding:10px 20px;
+background:#111;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+footer{
+background:#111;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+.countdown{
+font-size:24px;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#events">Events</a>
+<a href="#rsvp">RSVP</a>
+</nav>
+
+
+<header id="home">
+
+<h1>Hemanth Vinay ❤️ Swetha</h1>
+
+<p>Together with our families</p>
+
+<p>We invite you to celebrate our wedding</p>
+
+<p class="hashtag">#SVENAAY</p>
+
+<p>March 8 – March 11</p>
+
+<div class="countdown" id="countdown"></div>
+
+</header>
+
+
+
+<section id="events">
+
+<h1>Wedding Celebrations</h1>
+
+
+<div class="event">
+<h2>Wedding Ceremony</h2>
+<p><b>Date:</b> 8th March</p>
+<p><b>Time:</b> 10:00 AM onwards followed by Lunch</p>
+<p><b>Location:</b> Komarada – At Our Home</p>
+<p><b>Dress Code:</b> Traditional</p>
+</div>
+
+
+
+<div class="event">
+<h2>Sangeet Night</h2>
+<p><b>Date:</b> 9th March</p>
+<p><b>Time:</b> 6:00 PM onwards followed by Dinner</p>
+<p><b>Location:</b> AARIF Sea Side Resorts</p>
+<p><b>Dress Code:</b> Dark & Bling</p>
+
+<a class="mapbtn" href="https://share.google/nAe5jbrLQy1n11FQ3">View Location</a>
+</div>
+
+
+
+<div class="event">
+<h2>Haldi Ceremony</h2>
+<p><b>Date:</b> 10th March</p>
+<p><b>Time:</b> 8:00 AM onwards followed by Breakfast</p>
+<p><b>Location:</b> AARIF Sea Side Resorts</p>
+<p><b>Dress Code:</b> Shades of Yellow</p>
+
+<a class="mapbtn" href="https://share.google/nAe5jbrLQy1n11FQ3">View Location</a>
+</div>
+
+
+
+<div class="event">
+<h2>Mehendi</h2>
+<p><b>Date:</b> 10th March</p>
+<p><b>Time:</b> 6:00 PM onwards followed by Dinner</p>
+<p><b>Location:</b> AARIF Sea Side Resorts</p>
+<p><b>Dress Code:</b> Shades of Green</p>
+
+<a class="mapbtn" href="https://share.google/nAe5jbrLQy1n11FQ3">View Location</a>
+</div>
+
+
+
+<div class="event">
+<h2>Reception & Wedding</h2>
+<p><b>Date:</b> 11th March</p>
+<p><b>Time:</b> 4:00 PM onwards followed by Dinner</p>
+<p><b>Muhurtham:</b> 12:15 AM</p>
+<p><b>Location:</b> Simbaa Resorts and Convention</p>
+<p><b>Dress Code:</b> Traditional</p>
+
+<a class="mapbtn" href="https://maps.app.goo.gl/Y4KVrHMQtqKmHjF1A">View Location</a>
+</div>
+
+</section>
+
+
+
+<section id="rsvp">
+
+<h1>RSVP</h1>
+
+<p>Please confirm your presence</p>
+
+<form>
+<input type="text" placeholder="Your Name" required><br><br>
+<input type="email" placeholder="Email"><br><br>
+
+<select>
+<option>Will Attend</option>
+<option>Unable to Attend</option>
+</select><br><br>
+
+<button type="submit">Submit</button>
+</form>
+
+</section>
+
+
+
+<footer>
+
+<p>We look forward to celebrating with you ❤️</p>
+
+<h2>#SVENAAY</h2>
+
+<p>Hemanth Vinay & Swetha</p>
+
+</footer>
+
+
+
+<script>
+
+var weddingDate = new Date("Mar 8, 2026 10:00:00").getTime();
+
+var x = setInterval(function() {
+
+var now = new Date().getTime();
+
+var distance = weddingDate - now;
+
+var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+
+var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+
+document.getElementById("countdown").innerHTML =
+days + " Days " + hours + " Hours " + minutes + " Minutes to go";
+
+}, 1000);
+
+</script>
+
+
+</body>
+</html
